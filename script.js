@@ -7,11 +7,14 @@
 // ==========================================================================
 // 1. Projects Data Store (Case Details for Modal)
 // ==========================================================================
+const BASE_URL = (typeof import.meta !== 'undefined' && import.meta.env && import.meta.env.BASE_URL) ? import.meta.env.BASE_URL : './';
+
 const PROJECTS_DATA = {
   p1: {
     title: 'Portfolio Website Design',
     category: 'Web Design · UI/UX',
-    image: '/assets/projects/project-1-portfolio.jpg',
+    image: `${BASE_URL}assets/projects/project-1-portfolio.jpg`,
+    fallbackImage: `${BASE_URL}assets/project-1-portfolio.svg`,
     overview:
       'A personal portfolio website concept focused on presenting creative work, professional information, and projects through a modern and user-friendly interface.',
     goals: [
@@ -35,7 +38,8 @@ const PROJECTS_DATA = {
   p2: {
     title: 'Desert Safari Booking Platform',
     category: 'Booking Platform · Web Design · UI/UX',
-    image: '/assets/projects/project-2-safari.jpg',
+    image: `${BASE_URL}assets/projects/project-2-safari.jpg`,
+    fallbackImage: `${BASE_URL}assets/project-2-safari.svg`,
     overview:
       'A booking platform design for exploring desert safari packages, reviewing options, selecting booking details, and following a simple reservation journey.',
     goals: [
@@ -59,7 +63,8 @@ const PROJECTS_DATA = {
   p3: {
     title: 'Watch Animation Web Design',
     category: 'Motion UI · Web Design · UI/UX',
-    image: '/assets/projects/project-3-watch-anim.jpg',
+    image: `${BASE_URL}assets/projects/project-3-watch-anim.jpg`,
+    fallbackImage: `${BASE_URL}assets/project-3-watch-anim.svg`,
     overview:
       'A premium watch showcase concept featuring product-focused visuals, elegant presentation, and animated web design interactions.',
     goals: [
@@ -82,7 +87,8 @@ const PROJECTS_DATA = {
   p4: {
     title: 'SkyCars — Car Rental & Vehicle Booking Website',
     category: 'Web Application · UI/UX',
-    image: '/assets/projects/project-4-skycars.jpg',
+    image: `${BASE_URL}assets/projects/project-4-skycars.jpg`,
+    fallbackImage: `${BASE_URL}assets/project-4-skycars.svg`,
     overview:
       'A vehicle rental website concept designed to help users explore cars, compare options, and navigate the vehicle booking experience.',
     goals: [
@@ -105,7 +111,8 @@ const PROJECTS_DATA = {
   p5: {
     title: 'TechLearn — Technology Learning Platform',
     category: 'EdTech · Web Design · UI/UX',
-    image: '/assets/projects/project-5-techlearn.jpg',
+    image: `${BASE_URL}assets/projects/project-5-techlearn.jpg`,
+    fallbackImage: `${BASE_URL}assets/project-5-techlearn.svg`,
     overview:
       'An online learning platform concept focused on course discovery, student learning journeys, progress tracking, and an organized digital learning experience.',
     goals: [
@@ -128,7 +135,8 @@ const PROJECTS_DATA = {
   p6: {
     title: 'FoodieGo (Fast Food Delivery App)',
     category: 'Mobile App · UI/UX',
-    image: '/assets/projects/project-6-foodiego.jpg',
+    image: `${BASE_URL}assets/projects/project-6-foodiego.jpg`,
+    fallbackImage: `${BASE_URL}assets/project-6-foodiego.svg`,
     overview:
       'A mobile food delivery app design focused on food discovery, menu browsing, a clear ordering flow, and a convenient user experience.',
     goals: [
@@ -151,7 +159,8 @@ const PROJECTS_DATA = {
   p7: {
     title: 'Watch Web Application',
     category: 'Web Application · Product UI · UI/UX',
-    image: '/assets/projects/project-7-watch-app.jpg',
+    image: `${BASE_URL}assets/projects/project-7-watch-app.jpg`,
+    fallbackImage: `${BASE_URL}assets/project-7-watch-app.svg`,
     overview:
       'A watch-focused web application concept featuring a product presentation interface with an emphasis on visual appeal and user-friendly navigation.',
     goals: [
@@ -174,7 +183,8 @@ const PROJECTS_DATA = {
   p8: {
     title: 'Doctor Appointments',
     category: 'Healthcare · Web Design · Mobile App · UI/UX',
-    image: '/assets/projects/project-8-doctor.jpg',
+    image: `${BASE_URL}assets/projects/project-8-doctor.jpg`,
+    fallbackImage: `${BASE_URL}assets/project-8-doctor.svg`,
     overview:
       'A healthcare appointment interface concept designed to help users navigate doctor information and appointment booking through a clear, accessible experience.',
     goals: [
@@ -193,6 +203,123 @@ const PROJECTS_DATA = {
     tools: ['Figma', 'Healthcare UX', 'Accessibility (WCAG)', 'Appointment Booking Flow', 'Prototyping'],
     figmaUrl:
       'https://www.figma.com/proto/YDyPJgQATQno125QoMv5Fm/Untitled?node-id=1876-13719&t=JOFxSUZa6RFp6DQ8-1&scaling=contain&content-scaling=fixed&page-id=1123%3A6673&starting-point-node-id=1186%3A6673&show-proto-sidebar=1'
+  },
+  p9: {
+    title: 'Shaheen Express App',
+    category: 'UI/UX Design · Mobile Application',
+    image: `${BASE_URL}assets/projects/image%202/shaheen%202.png`,
+    overview:
+      'End-to-end intercity bus booking mobile application ("Go Shaheen") and operations dashboard designed to simplify route search, seat selection, digital ticketing, and local payments across Pakistan.',
+    goals: [
+      'Streamline intercity bus ticket booking from city search to QR e-ticket generation.',
+      'Provide visual seat availability including standard, booked, selected, and ladies-only seats.',
+      'Support familiar local payment options alongside credit/debit cards and terminal pay.'
+    ],
+    features: [
+      'Onboarding screens, secure login, and personalized route home dashboard',
+      'Interactive bus seat map selector with real-time fare calculation',
+      'Passenger details and CNIC/contact validation flow',
+      'JazzCash, Easypaisa, Visa/Mastercard, and Bank Transfer checkout options',
+      'Instant booking confirmation, scannable QR digital e-ticket, and admin analytics dashboard'
+    ],
+    approach:
+      'Designed a clean mobile-first booking flow in Figma pairing crisp white cards with high-contrast red brand accents for clear primary actions and effortless ticket retrieval.',
+    tools: ['Figma', 'Mobile App UI/UX', 'User Flows', 'Seat Map UX', 'Interactive Prototyping'],
+    figmaUrl:
+      'https://www.figma.com/proto/YDyPJgQATQno125QoMv5Fm/Untitled?node-id=2133-14159&t=UtjDbhwPL7b00lUl-1&scaling=scale-down&content-scaling=fixed&page-id=1123%3A6673&starting-point-node-id=1186%3A6673&show-proto-sidebar=1',
+    ctaLabel: 'View Project'
+  },
+  f1: {
+    title: 'Kabella Website',
+    category: 'Frontend Development · Restaurant Web App',
+    image: `${BASE_URL}assets/projects/image%202/Kabella-2026-11-26-18_17_01.png`,
+    overview:
+      'Responsive fast-food restaurant website for Kabeela Fast Food Corner in Kohat featuring signature burgers, artisan pizzas, mega family feasts, dining ambiance showcases, customer reviews, and direct ordering.',
+    goals: [
+      'Present high-appetite menu categories with clear pricing and instant add-to-order controls.',
+      'Highlight mega combo deals, restaurant ambiance gallery, and verified local reviews.',
+      'Deliver fast mobile and desktop performance with clear call and WhatsApp order actions.'
+    ],
+    features: [
+      'Hero showcase with quick Order Now and Explore Menu actions',
+      'Signature Favorites product grid with item ratings, tags, and pricing',
+      'Mega Family Feast promotional banner and interior gallery showcase',
+      'Customer testimonials grid and Kohat location/hours footer'
+    ],
+    approach:
+      'Built a warm dark-themed single-page React application styled with Tailwind CSS, emphasizing rich food photography, crisp card contrast, and responsive layouts across all devices.',
+    tools: ['React', 'Tailwind CSS', 'JavaScript', 'Vite', 'Responsive UI'],
+    figmaUrl: 'https://mobiikhan.github.io/Kabella/',
+    ctaLabel: 'View Live Website'
+  },
+  f2: {
+    title: 'Qatar Desert Safari',
+    category: 'Frontend Development · Tourism & Booking',
+    image: `${BASE_URL}assets/projects/image%202/Qatar-2026-11-26-18_17_56.png`,
+    overview:
+      'Luxury Qatar desert safari booking website for Doha and Khor Al Adaid expeditions, combining an editorial Arabian aesthetic with package browsing, interactive booking search, and concierge contact.',
+    goals: [
+      'Convey an authentic 5-star luxury desert hospitality experience in Doha and Sealine.',
+      'Let travelers select safari tour, date, guest count, and 4x4 vehicle right from the hero.',
+      'Showcase curated expeditions, dune bashing, stargazing, and visual photography cleanly.'
+    ],
+    features: [
+      'Interactive hero booking bar (Tour, Date, Travelers, 4x4 Vehicle selector)',
+      'Signature Collections cards with duration, QAR pricing, and ratings',
+      'Qatar Desert Adventures split showcase and curated Visual Gallery',
+      '24/7 Doha Concierge contact and multi-column footer navigation'
+    ],
+    approach:
+      'Developed with React and Tailwind CSS using dark charcoal surfaces paired with warm golden amber typography and refined editorial spacing.',
+    tools: ['React', 'Tailwind CSS', 'JavaScript', 'Vite', 'Responsive Design'],
+    figmaUrl: 'https://123zakir.github.io/Qatar/',
+    ctaLabel: 'View Live Website'
+  },
+  f3: {
+    title: 'Soul-Food-Club',
+    category: 'Frontend Development · Food Ordering Web App',
+    image: `${BASE_URL}assets/projects/image%202/Soul-Food-Club-2026-11-26-18_14_35.png`,
+    overview:
+      'Interactive restaurant and fast-food ordering web application for Soul Food Club (Kohat) featuring a searchable multi-category menu, hot & mega deals, team profiles, photo gallery, and map integration.',
+    goals: [
+      'Make browsing dozens of pizzas, burgers, rolls, pasta, fries, and beverages effortless.',
+      'Highlight Family Deals and Boys Deals with clear item breakdowns and pricing.',
+      'Build customer trust with a Meet Our Team section, gallery, and interactive location card.'
+    ],
+    features: [
+      'Searchable menu with instant category tabs (Pizza, Burgers, Rolls, Pasta, Fries, Drinks)',
+      'Hot & Mega Deals, Family Deals, and Boys Deals sections',
+      'Meet Our Team member cards and filterable Restaurant Gallery',
+      'Direct call, WhatsApp ordering, and interactive Kohat location map'
+    ],
+    approach:
+      'Implemented modular React components with Tailwind CSS to keep a large, media-rich menu fast, filterable, and easy to navigate on both mobile phones and desktops.',
+    tools: ['React', 'Tailwind CSS', 'JavaScript', 'Vite', 'Interactive UI'],
+    figmaUrl: 'https://mubashirre.github.io/Soul-Food-Club/',
+    ctaLabel: 'View Live Website'
+  },
+  f4: {
+    title: 'Kami E-Commerce',
+    category: 'Frontend Development · E-Commerce Store',
+    image: `${BASE_URL}assets/projects/image%202/Kami-Ecommerce-.png`,
+    overview:
+      'Modern lifestyle e-commerce storefront featuring department browsing, a spotlight horology showcase, limited-time flash sale countdowns, trending catalog filters, and dark/light theme switching.',
+    goals: [
+      'Create a clean, trustworthy online shopping interface across watches, beauty, tech, and lifestyle.',
+      'Spotlight flagship products with detailed movement/material specs and quick add-to-bag flows.',
+      'Support responsive product grids, category filtering, and accessible theme switching.'
+    ],
+    features: [
+      'Shop by Category visual department cards and Top Promo Bar',
+      'Signature Spotlight showcase for featured chronograph watches',
+      'Limited-Time Flash Sale banner with live countdown display',
+      'Trending Catalog with Featured/Best Sellers/New Arrivals tabs and customer stories'
+    ],
+    approach:
+      'Engineered with React and Tailwind CSS supporting smooth dark/light mode transitions, responsive product cards, and clean visual hierarchy.',
+    tools: ['React', 'Tailwind CSS', 'JavaScript', 'Vite', 'E-Commerce UI'],
+    figmaUrl: 'https://mubashirre.github.io/Kami-Ecommerce/',
+    ctaLabel: 'View Live Website'
   }
 };
 
@@ -201,6 +328,7 @@ const PROJECTS_DATA = {
 // ==========================================================================
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  initNavbarScroll();
   initNavigation();
   initProfilePhoto();
   initProjectsFilter();
@@ -209,6 +337,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initContactForm();
   initCopyButtons();
   initScrollSpy();
+  initScrollReveal();
   initScrollToTop();
 });
 
@@ -332,11 +461,11 @@ function initProfilePhoto() {
 }
 
 // ==========================================================================
-// 6. Project Category Filter
+// 6. Project Category Filter (UI/UX Projects Grid)
 // ==========================================================================
 function initProjectsFilter() {
   const filterTabs = document.querySelectorAll('.filter-tab');
-  const projectCards = document.querySelectorAll('.project-card');
+  const projectCards = document.querySelectorAll('#projects-grid .project-card');
 
   filterTabs.forEach((tab) => {
     tab.addEventListener('click', () => {
@@ -350,7 +479,7 @@ function initProjectsFilter() {
       tab.classList.add('active');
       tab.setAttribute('aria-selected', 'true');
 
-      // Filter cards
+      // Filter UI/UX cards
       projectCards.forEach((card) => {
         const categories = card.getAttribute('data-category') || '';
         if (filter === 'all' || categories.includes(filter)) {
@@ -410,8 +539,12 @@ function initProjectModal() {
   }
 
   function openModal(project) {
+    const ctaText = project.ctaLabel || 'Open Figma Prototype';
+    const fallbackAttr = project.fallbackImage
+      ? `onerror="this.onerror=null;this.src='${project.fallbackImage}';"`
+      : '';
     modalContent.innerHTML = `
-      <img src="${project.image}" alt="${project.title} Preview" class="modal-header-img" onerror="this.onerror=null;this.src=this.src.replace('/projects/','/').replace('.jpg','.svg');" />
+      <img src="${project.image}" alt="${project.title} Preview" class="modal-header-img" ${fallbackAttr} />
       <div class="modal-content-wrap">
         <div>
           <span class="modal-tag">${project.category}</span>
@@ -435,7 +568,7 @@ function initProjectModal() {
         </div>
 
         <div class="modal-section-block">
-          <h4 class="modal-section-title">Design Approach</h4>
+          <h4 class="modal-section-title">Approach</h4>
           <p class="modal-overview" style="font-size: 0.92rem;">${project.approach}</p>
         </div>
 
@@ -449,7 +582,7 @@ function initProjectModal() {
         <div class="modal-footer-cta">
           <button class="btn btn-secondary btn-sm" id="modal-inner-close">Close Details</button>
           <a href="${project.figmaUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-            <span>Open Figma Prototype</span>
+            <span>${ctaText}</span>
             <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
               <polyline points="15 3 21 3 21 9"></polyline>
@@ -483,37 +616,20 @@ function initProjectModal() {
 }
 
 // ==========================================================================
-// 8. CV Download Handler & Toast Feedback
+// 8. CV Download Handler & Toast Feedback (Real Updated PDF)
 // ==========================================================================
 const CV_FILENAME = 'Mubashir_Rehman_CV.pdf';
-const CV_BASE64 = 'JVBERi0xLjQKJeLjz9MKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIgNzkyXSAvUmVzb3VyY2VzIDw8IC9Gb250IDw8IC9GMSA0IDAgUiAvRjIgNSAwIFIgPj4gPj4gL0NvbnRlbnRzIDYgMCBSID4+CmVuZG9iago0IDAgb2JqCjw8IC9UeXBlIC9Gb250IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYSA+PgplbmRvYmoKNSAwIG9iago8PCAvVHlwZSAvRm9udCAvU3VidHlwZSAvVHlwZTEgL0Jhc2VGb250IC9IZWx2ZXRpY2EtQm9sZCA+PgplbmRvYmoKNiAwIG9iago8PCAvTGVuZ3RoIDU2MzggPj4Kc3RyZWFtCjAuOTUgMC45NiAwLjk5IHJnIDQwIDcwMCA1MzIgNzIgcmUgZgowLjQwIDAuNDUgMC45MCBSRyAyIHcgNDAgNzAwIG0gNTcyIDcwMCBsIFMKMC4wOCAwLjEwIDAuMjUgcmcKQlQgL0YyIDIyIFRmIDU0IDc0MiBUZCAoTXViYXNoaXIgUmVobWFuKSBUaiBFVAowLjM1IDAuNDAgMC42MCByZwpCVCAvRjEgMTEgVGYgNTQgNzI0IFRkIChTb2Z0d2FyZSBFbmdpbmVlciAgfCAgVUkvVVggRGVzaWduZXIgIHwgIEZyb250ZW5kIERldmVsb3BlcikgVGogRVQKMC40MCAwLjQ1IDAuNTUgcmcKQlQgL0YxIDkgVGYgNTQgNzA5IFRkIChJc2xhbWFiYWQvUmF3YWxwaW5kaSwgUGFraXN0YW4gIHwgIDAzMzQgMjkxMTI0NCAgfCAgbXViYXNoaXJraGF4MUBnbWFpbC5jb20gIHwgIGxpbmtlZGluLmNvbS9pbi9tdWJhc2hpci1yZWhtYW4tOTRiNTI5Mjk0KSBUaiBFVAowLjIwIDAuMjUgMC42MCByZwpCVCAvRjIgMTIgVGYgNDAgNjc1IFRkIChQUk9GRVNTSU9OQUwgU1VNTUFSWSkgVGogRVQKMC44NSAwLjg4IDAuOTUgUkcgMSB3IDQwIDY3MSBtIDU3MiA2NzEgbCBTCjAuMjAgMC4yMCAwLjI1IHJnCkJUIC9GMSA5LjUgVGYgNDAgNjU3IFRkIChCUyBTb2Z0d2FyZSBFbmdpbmVlcmluZyBncmFkdWF0ZSB3aXRoIDErIHllYXJzIG9mIGhhbmRzLW9uIGV4cGVyaWVuY2UgZGVzaWduaW5nIGludHVpdGl2ZSBkaWdpdGFsIGV4cGVyaWVuY2VzIGFuZCBidWlsZGluZykgVGogRVQKMC4yMCAwLjIwIDAuMjUgcmcKQlQgL0YxIDkuNSBUZiA0MCA2NDQgVGQgKHJlc3BvbnNpdmUgd2ViIGludGVyZmFjZXMuIFByb2ZpY2llbnQgaW4gRmlnbWEgZm9yIHdpcmVmcmFtaW5nLCB1c2VyIGZsb3dzLCBhbmQgaW50ZXJhY3RpdmUgcHJvdG90eXBpbmcsIGFuZCBpbiBIVE1MNSwgQ1NTMywgYW5kKSBUaiBFVAowLjIwIDAuMjAgMC4yNSByZwpCVCAvRjEgOS41IFRmIDQwIDYzMSBUZCAoSmF2YVNjcmlwdCBmb3IgdHJhbnNsYXRpbmcgZGVzaWducyBpbnRvIGZ1bmN0aW9uYWwsIG1vZGVybiB3ZWIgZXhwZXJpZW5jZXMuIEV4cGVyaWVuY2VkIGluIGNsaWVudCBmcmVlbGFuY2UgYW5kIGludGVybnNoaXAgcHJvamVjdHMuKSBUaiBFVAowLjIwIDAuMjUgMC42MCByZwpCVCAvRjIgMTIgVGYgNDAgNjA3IFRkIChDT1JFIEVYUEVSVElTRSAmIFNLSUxMUykgVGogRVQKMC44NSAwLjg4IDAuOTUgUkcgMSB3IDQwIDYwMyBtIDU3MiA2MDMgbCBTCjAuMTUgMC4xOCAwLjMwIHJnCkJUIC9GMiA5LjUgVGYgNDAgNTkwIFRkIChVSS9VWCBEZXNpZ246KSBUaiBFVAowLjI1IDAuMjUgMC4zMCByZwpCVCAvRjEgOS41IFRmIDEyMCA1OTAgVGQgKEZpZ21hLCBVSSBEZXNpZ24sIFVYIERlc2lnbiwgV2lyZWZyYW1pbmcsIFVzZXIgRmxvd3MsIEludGVyYWN0aXZlIFByb3RvdHlwaW5nLCBEZXNpZ24gU3lzdGVtcywgVmlzdWFsIEhpZXJhcmNoeSkgVGogRVQKMC4xNSAwLjE4IDAuMzAgcmcKQlQgL0YyIDkuNSBUZiA0MCA1NzYgVGQgKEZyb250ZW5kIERldjopIFRqIEVUCjAuMjUgMC4yNSAwLjMwIHJnCkJUIC9GMSA5LjUgVGYgMTIwIDU3NiBUZCAoSFRNTDUsIENTUzMsIEphdmFTY3JpcHQgXChWYW5pbGxhXCksIFJlYWN0LmpzIEJhc2ljcywgUmVzcG9uc2l2ZSBMYXlvdXRzLCBDU1MgQW5pbWF0aW9ucywgR2l0ICYgR2l0SHViKSBUaiBFVAowLjE1IDAuMTggMC4zMCByZwpCVCAvRjIgOS41IFRmIDQwIDU2MiBUZCAoQUkgJiBQcm9kdWN0aXZpdHk6KSBUaiBFVAowLjI1IDAuMjUgMC4zMCByZwpCVCAvRjEgOS41IFRmIDEyMCA1NjIgVGQgKEFJLUFzc2lzdGVkIERlc2lnbiBUb29scywgUHJvbXB0IEVuZ2luZWVyaW5nLCBDYW52YSwgTVMgT2ZmaWNlIFwoV29yZCwgRXhjZWwsIFBvd2VyUG9pbnRcKSwgRG9jdW1lbnRhdGlvbikgVGogRVQKMC4yMCAwLjI1IDAuNjAgcmcKQlQgL0YyIDEyIFRmIDQwIDUzOCBUZCAoV09SSyBFWFBFUklFTkNFICYgSU5URVJOU0hJUFMpIFRqIEVUCjAuODUgMC44OCAwLjk1IFJHIDEgdyA0MCA1MzQgbSA1NzIgNTM0IGwgUwowLjEwIDAuMTUgMC4zMCByZwpCVCAvRjIgMTAuNSBUZiA0MCA1MjAgVGQgKFVJL1VYIERlc2lnbmVyICYgRnJvbnRlbmQgRGV2ZWxvcGVyICAtLSAgU2VsZi1FbXBsb3llZCkgVGogRVQKMC40NSAwLjUwIDAuNjAgcmcKQlQgL0YxIDkuNSBUZiA0NDAgNTIwIFRkIChKYW4gMjAyNSAtIFByZXNlbnQpIFRqIEVUCjAuMjUgMC4yNSAwLjMwIHJnCkJUIC9GMSA5IFRmIDUyIDUwNiBUZCAoLSBEZXNpZ25lZCBtb2Rlcm4gd2ViIGFuZCBtb2JpbGUgYXBwbGljYXRpb24gaW50ZXJmYWNlcyBpbiBGaWdtYSB3aXRoIGludGVyYWN0aXZlIHByb3RvdHlwZXMgYW5kIHVzZXIgZmxvd3MuKSBUaiBFVAowLjI1IDAuMjUgMC4zMCByZwpCVCAvRjEgOSBUZiA1MiA0OTQgVGQgKC0gRGV2ZWxvcGVkIHJlc3BvbnNpdmUgZnJvbnRlbmQgbGF5b3V0cyB1c2luZyBIVE1MLCBDU1MsIGFuZCBKYXZhU2NyaXB0LCBlbnN1cmluZyBjcm9zcy1kZXZpY2UgdXNhYmlsaXR5IGFuZCBjbGVhbiBjb2RlLikgVGogRVQKMC4yNSAwLjI1IDAuMzAgcmcKQlQgL0YxIDkgVGYgNTIgNDgyIFRkICgtIE1hbmFnZWQgY2xpZW50IGRlc2lnbiByZXF1aXJlbWVudHMsIGl0ZXJhdGl2ZSBmZWVkYmFjayBjeWNsZXMsIGFuZCBwcmVwYXJlZCBwcm9tb3Rpb25hbCBhc3NldHMgJiBkb2N1bWVudGF0aW9uLikgVGogRVQKMC4xMCAwLjE1IDAuMzAgcmcKQlQgL0YyIDEwLjUgVGYgNDAgNDY2IFRkIChVSS9VWCBEZXNpZ24gSW50ZXJuICAtLSAgQ29kZUFscGhhKSBUaiBFVAowLjQ1IDAuNTAgMC42MCByZwpCVCAvRjEgOS41IFRmIDQxMCA0NjYgVGQgKDEwIEp1bHkgMjAyNiAtIDEwIEF1Z3VzdCAyMDI2KSBUaiBFVAowLjI1IDAuMjUgMC4zMCByZwpCVCAvRjEgOSBUZiA1MiA0NTIgVGQgKC0gRGVzaWduZWQgaGlnaC1maWRlbGl0eSB1c2VyIGludGVyZmFjZXMgYW5kIHdpcmVmcmFtZXMgaW4gRmlnbWEgYXBwbHlpbmcgcmVzcG9uc2l2ZSBkZXNpZ24gcHJpbmNpcGxlcy4pIFRqIEVUCjAuMjUgMC4yNSAwLjMwIHJnCkJUIC9GMSA5IFRmIDUyIDQ0MCBUZCAoLSBDcmVhdGVkIHVzZXIgZmxvd3MgYW5kIGludGVyYWN0aXZlIHByb3RvdHlwZXMgdHJhbnNsYXRpbmcgcHJvamVjdCBzcGVjaWZpY2F0aW9ucyBpbnRvIGludHVpdGl2ZSBsYXlvdXRzLikgVGogRVQKMC4xMCAwLjE1IDAuMzAgcmcKQlQgL0YyIDEwLjUgVGYgNDAgNDI0IFRkIChGcm9udGVuZCBEZXZlbG9wbWVudCBJbnRlcm4gIC0tICBEZWNvZGUgTGFicykgVGogRVQKMC40NSAwLjUwIDAuNjAgcmcKQlQgL0YxIDkuNSBUZiAzOTUgNDI0IFRkIChTZXB0IDIwMjYgLSBPY3QgMjAyNiB8IFJlbW90ZSkgVGogRVQKMC4yNSAwLjI1IDAuMzAgcmcKQlQgL0YxIDkgVGYgNTIgNDEwIFRkICgtIEJ1aWx0IGFuZCByZWZpbmVkIGludGVyZmFjZSBjb21wb25lbnRzIHdpdGggSFRNTCwgQ1NTLCBhbmQgSmF2YVNjcmlwdCBhZGhlcmluZyB0byByZXNwb25zaXZlIGZyb250ZW5kIGZ1bmRhbWVudGFscy4pIFRqIEVUCjAuMTAgMC4xNSAwLjMwIHJnCkJUIC9GMiAxMC41IFRmIDQwIDM5NCBUZCAoVUkvVVggRGVzaWduIEludGVybiAgLS0gIFN5bnRlY3hodWIpIFRqIEVUCjAuNDUgMC41MCAwLjYwIHJnCkJUIC9GMSA5LjUgVGYgMzkwIDM5NCBUZCAoMTIgU2VwdCAyMDI2IC0gMTIgT2N0IDIwMjYgfCBSZW1vdGUpIFRqIEVUCjAuMjUgMC4yNSAwLjMwIHJnCkJUIC9GMSA5IFRmIDUyIDM4MCBUZCAoLSBFeGVjdXRlZCBVSSBkZXNpZ24gdGFza3MgYW5kIHJlc3BvbnNpdmUgaW50ZXJmYWNlIGNvbmNlcHRzLCB3aXJlZnJhbWluZyBhbmQgcHJvdG90eXBpbmcga2V5IGRpZ2l0YWwgam91cm5leXMuKSBUaiBFVAowLjIwIDAuMjUgMC42MCByZwpCVCAvRjIgMTIgVGYgNDAgMzU4IFRkIChGRUFUVVJFRCBERVNJR04gJiBGUk9OVEVORCBQUk9KRUNUUykgVGogRVQKMC44NSAwLjg4IDAuOTUgUkcgMSB3IDQwIDM1NCBtIDU3MiAzNTQgbCBTCjAuMTUgMC4xOCAwLjMwIHJnCkJUIC9GMiA5LjUgVGYgNDAgMzQyIFRkIChQb3J0Zm9saW8gV2Vic2l0ZSBEZXNpZ246KSBUaiBFVAowLjI1IDAuMjUgMC4zMCByZwpCVCAvRjEgOSBUZiAxNzUgMzQyIFRkIChQZXJzb25hbCBwb3J0Zm9saW8gY29uY2VwdCBwcmVzZW50aW5nIGNyZWF0aXZlIHdvcmsgYW5kIGRlc2lnbiBjYXNlIHN0dWRpZXMgd2l0aCBoaWdoIHZpc3VhbCBhcHBlYWwuKSBUaiBFVAowLjE1IDAuMTggMC4zMCByZwpCVCAvRjIgOS41IFRmIDQwIDMyOSBUZCAoRGVzZXJ0IFNhZmFyaSBCb29raW5nIFBsYXRmb3JtOikgVGogRVQKMC4yNSAwLjI1IDAuMzAgcmcKQlQgL0YxIDkgVGYgMTk1IDMyOSBUZCAoVG91ciBleHBsb3JhdGlvbiwgcGFja2FnZSBjb21wYXJpc29uLCBhbmQgc3RyZWFtbGluZWQgbXVsdGktc3RlcCByZXNlcnZhdGlvbiBib29raW5nIGpvdXJuZXkuKSBUaiBFVAowLjE1IDAuMTggMC4zMCByZwpCVCAvRjIgOS41IFRmIDQwIDMxNiBUZCAoU2t5Q2FycyBSZW50YWwgV2Vic2l0ZTopIFRqIEVUCjAuMjUgMC4yNSAwLjMwIHJnCkJUIC9GMSA5IFRmIDE2NSAzMTYgVGQgKFZlaGljbGUgcmVudGFsIGNhdGFsb2csIGNhciBmaWx0ZXJpbmcsIHNwZWNpZmljYXRpb24gY29tcGFyaXNvbiwgYW5kIHNlYW1sZXNzIGJvb2tpbmcgZXhwZXJpZW5jZS4pIFRqIEVUCjAuMTUgMC4xOCAwLjMwIHJnCkJUIC9GMiA5LjUgVGYgNDAgMzAzIFRkIChGb29kaWVHbyBEZWxpdmVyeSBBcHA6KSBUaiBFVAowLjI1IDAuMjUgMC4zMCByZwpCVCAvRjEgOSBUZiAxNjAgMzAzIFRkIChNb2JpbGUgZm9vZCBkZWxpdmVyeSBhcHAgVUkgZm9jdXNpbmcgb24gZmFzdCBkaXNjb3ZlcnksIG1lbnUgYnJvd3NpbmcsIGFuZCBjbGVhciBjYXJ0L29yZGVyIGNoZWNrb3V0LikgVGogRVQKMC4xNSAwLjE4IDAuMzAgcmcKQlQgL0YyIDkuNSBUZiA0MCAyOTAgVGQgKFRlY2hMZWFybiAmIERvY3RvciBBcHBvaW50bWVudHM6KSBUaiBFVAowLjI1IDAuMjUgMC4zMCByZwpCVCAvRjEgOSBUZiAyMTUgMjkwIFRkIChJbnRlcmFjdGl2ZSBvbmxpbmUgY291cnNlIGxlYXJuaW5nIExNUyBhbmQgYWNjZXNzaWJsZSB0ZWxlbWVkaWNpbmUgYXBwb2ludG1lbnQgc2NoZWR1bGluZyBwbGF0Zm9ybS4pIFRqIEVUCjAuMjAgMC4yNSAwLjYwIHJnCkJUIC9GMiAxMiBUZiA0MCAyNjggVGQgKEVEVUNBVElPTiAmIENFUlRJRklDQVRJT05TKSBUaiBFVAowLjg1IDAuODggMC45NSBSRyAxIHcgNDAgMjY0IG0gNTcyIDI2NCBsIFMKMC4xMCAwLjE1IDAuMzAgcmcKQlQgL0YyIDkuNSBUZiA0MCAyNTIgVGQgKEJhY2hlbG9yIG9mIFNjaWVuY2UgaW4gU29mdHdhcmUgRW5naW5lZXJpbmcpIFRqIEVUCjAuNDUgMC41MCAwLjYwIHJnCkJUIC9GMSA5IFRmIDQ0MCAyNTIgVGQgKE9jdCAyMDIxIC0gSnVuZSAyMDI1KSBUaiBFVAowLjMwIDAuMzUgMC40NSByZwpCVCAvRjEgOSBUZiA0MCAyNDAgVGQgKFRoZSBDaXR5IFVuaXZlcnNpdHkgb2YgU2NpZW5jZSBhbmQgSW5mb3JtYXRpb24gVGVjaG5vbG9neSwgUGVzaGF3YXIpIFRqIEVUCjAuMTUgMC4xOCAwLjMwIHJnCkJUIC9GMiA5LjUgVGYgNDAgMjI2IFRkIChDZXJ0aWZpY2F0aW9uczopIFRqIEVUCjAuMjUgMC4yNSAwLjMwIHJnCkJUIC9GMSA5IFRmIDExNSAyMjYgVGQgKFVJL1VYIERlc2lnbiBDZXJ0aWZpY2F0aW9uICB8ICBQcm9tcHQgRW5naW5lZXJpbmcgLS0gMSBNaWxsaW9uIFByb21wdGVycykgVGogRVQKZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgNwowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMTUgMDAwMDAgbiAKMDAwMDAwMDA2NCAwMDAwMCBuIAowMDAwMDAwMTIxIDAwMDAwIG4gCjAwMDAwMDAyNTcgMDAwMDAgbiAKMDAwMDAwMDMyNyAwMDAwMCBuIAowMDAwMDAwNDAyIDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgNyAvUm9vdCAxIDAgUiA+PgpzdGFydHhyZWYKNjA5MgolJUVPRg==';
-
-function downloadCV() {
-  const bytes = Uint8Array.from(atob(CV_BASE64), (ch) => ch.charCodeAt(0));
-  const blob = new Blob([bytes], { type: 'application/pdf' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = CV_FILENAME;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 2000);
-}
 
 function initCVDownload() {
+  const cvUrl = `${BASE_URL}assets/${CV_FILENAME}`;
   const cvButtons = document.querySelectorAll(
     '.cv-download-trigger, #nav-download-cv, a[href$="Mubashir_Rehman_CV.pdf"]'
   );
   cvButtons.forEach((btn) => {
-    btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      try {
-        downloadCV();
-        showToast('Downloading ' + CV_FILENAME + '...');
-      } catch (err) {
-        window.open('assets/' + CV_FILENAME, '_blank');
-      }
+    btn.setAttribute('href', cvUrl);
+    btn.setAttribute('download', CV_FILENAME);
+    btn.addEventListener('click', () => {
+      showToast('Downloading ' + CV_FILENAME + '...');
     });
   });
 }
@@ -688,8 +804,67 @@ function initScrollSpy() {
 }
 
 // ==========================================================================
-// 12. Scroll to Top Floating Button
+// 12. Navbar Scroll Effect, Scroll Reveal & Scroll to Top
 // ==========================================================================
+function initNavbarScroll() {
+  const navbar = document.getElementById('navbar');
+  if (!navbar) return;
+
+  const updateNavbar = () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 24);
+  };
+
+  updateNavbar();
+  window.addEventListener('scroll', updateNavbar, { passive: true });
+}
+
+function initScrollReveal() {
+  if (!window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    return;
+  }
+
+  const revealTargets = document.querySelectorAll(
+    '.section-header, .projects-category-header, .highlight-card, .skill-category-card, .timeline-card, .project-card, .process-step-card, .cert-card, .edu-card, .contact-card, .contact-form-wrapper'
+  );
+
+  if (!revealTargets.length || !('IntersectionObserver' in window)) {
+    return;
+  }
+
+  document.documentElement.classList.add('js-reveal-ready');
+
+  revealTargets.forEach((el) => {
+    el.classList.add('reveal-item');
+    const parent = el.parentElement;
+    if (parent) {
+      const siblingIndex = Array.from(parent.children).indexOf(el);
+      const delayMs = (siblingIndex % 4) * 65;
+      el.style.transitionDelay = `${delayMs}ms`;
+    }
+  });
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          // Clear stagger delay after entrance completes so hover transitions stay instant
+          setTimeout(() => {
+            entry.target.style.transitionDelay = '';
+          }, 700);
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.08,
+      rootMargin: '0px 0px -40px 0px'
+    }
+  );
+
+  revealTargets.forEach((el) => observer.observe(el));
+}
+
 function initScrollToTop() {
   const scrollBtn = document.getElementById('scroll-to-top');
   if (scrollBtn) {
